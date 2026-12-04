@@ -323,3 +323,25 @@ if('IntersectionObserver' in window){
     });
   });
 })();
+
+// ===== Home video hero: pause/play button; stays still for visitors who ask for less motion =====
+(() => {
+  const video = document.querySelector('.vhero-video');
+  const btn = document.querySelector('.vhero-pause');
+  if(!video || !btn) return;
+  const set = (paused) => {
+    btn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+    btn.setAttribute('aria-label', paused ? 'Play background video' : 'Pause background video');
+  };
+  btn.addEventListener('click', () => {
+    if(video.paused){ video.play().catch(() => {}); set(false); }
+    else { video.pause(); set(true); }
+  });
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    video.removeAttribute('autoplay'); video.pause(); set(true);
+  }
+  // Keep the hero below the fixed header whatever its height.
+  const h = document.getElementById('siteHeader');
+  const fit = () => { if(h) document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
+  fit(); window.addEventListener('resize', fit, {passive:true});
+})();

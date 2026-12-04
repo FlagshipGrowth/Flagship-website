@@ -100,9 +100,9 @@ fbq('track', 'PageView');
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"></noscript>
 <link rel="icon" type="image/svg+xml" href="assets/brand/mark.svg">
 <link rel="icon" type="image/png" href="assets/brand/favicon-32.png">
-<link rel="stylesheet" href="css/style.css?v=31">
+<link rel="stylesheet" href="css/style.css?v=32">
 </head>
-<body>
+<body class="page-home">
 <a class="skip-link" href="#main">Skip to content</a>
 
 <div class="progress-bar" id="progressBar"></div>
@@ -135,34 +135,35 @@ fbq('track', 'PageView');
 
 <main id="main">
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-inner">
-      <p class="eyebrow reveal-up">Amazon &middot; TikTok Shop &middot; Walmart</p>
-      <h1 class="hero-title hero-title--long">
-        <span class="line"><span class="reveal-word">Your&nbsp;digital</span> <span class="reveal-word">shelf</span></span>
-        <span class="line"><span class="reveal-word">performance</span> <span class="reveal-word">shapes</span></span>
-        <span class="line"><span class="reveal-word accent-text">the&nbsp;voice</span> <span class="reveal-word accent-text">of&nbsp;your</span></span>
-        <span class="line"><span class="reveal-word accent-text">customer.</span></span>
-      </h1>
-      <div class="hero-sub reveal-up">
-        <p><strong>We help you compete against every brand on the digital shelf.</strong> We work hard for the clicks that convert, then make sure every shopper lands on an experience built to buy.</p>
-        <div class="hero-ctas">
-          <a href="contact.html" class="btn btn-pill btn-accent">Get your Free Growth Audit</a>
-          <a href="contact.html#book" class="btn btn-pill btn-outline">Book a 30-min call</a>
-        </div>
-      </div>
-      <ul class="hero-proof reveal-up">
-        <li><b>Amazon SPN</b> Verified Partner</li>
-        <li><b>TikTok Shop</b> Certified Agency</li>
-        <li>Trusted by <b>Opopop, Hapad, Ramen Bae, VERB</b> and 200+ brands</li>
+  <!-- HERO: full-bleed background video -->
+  <section class="vhero" aria-labelledby="vhero-h">
+    <video class="vhero-video" src="assets/video/hero-search.mp4" poster="assets/video/hero-search-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+    <div class="vhero-scrim" aria-hidden="true"></div>
+    <div class="vhero-inner">
+      <p class="vhero-eyebrow">Amazon &middot; Walmart &middot; TikTok Shop</p>
+      <h1 id="vhero-h" class="vhero-title">Every sale starts with a search. <span>Win on the digital shelf.</span></h1>
+      <p class="vhero-sub">Your customers&rsquo; shopping journey starts on Amazon, Walmart and TikTok Shop. We make sure your brand is what they find: <strong>$650M+</strong> in sales for 200+ brands.</p>
+      <a class="fg-typer" href="contact.html" aria-label="Get your Free Growth Audit">
+        <span class="fg-typer-line fg-t1" aria-hidden="true">Get your Free Growth Audit<i class="fg-caret"></i></span>
+        <span class="fg-typer-line fg-t2" aria-hidden="true">Win the top of the shelf<i class="fg-caret"></i></span>
+        <span class="fg-typer-line fg-t3" aria-hidden="true">See where your shelf is leaking<i class="fg-caret"></i></span>
+      </a>
+      <a class="vhero-call" href="contact.html#book">or book a 30-min call <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D6FF3F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <ul class="vhero-checks">
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D6FF3F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>No commitment</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D6FF3F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>30-60-90 day plan, fixes ranked by value</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D6FF3F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Amazon SPN Verified Partner</li>
+        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D6FF3F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>TikTok Shop Certified Agency</li>
       </ul>
     </div>
-    <!-- SHELF SCENE -->
-    <figure class="hero-scene reveal-up" aria-hidden="false">
-      <picture><source type="image/webp" srcset="assets/img/hero/shelf-scene-900.webp?v=3 900w, assets/img/hero/shelf-scene.webp?v=3 1487w" sizes="100vw"><img src="assets/img/hero/shelf-scene.jpg?v=3" alt="Products on a store shelf next to the same products in an online search results grid" width="1487" height="482" fetchpriority="high" decoding="async"></picture>
-    </figure>
+    <button type="button" class="vhero-pause" aria-label="Pause background video" aria-pressed="false"><svg class="i-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+    <div class="vhero-ticker" aria-label="Client results">
+      <span class="vhero-ticker-label"><i aria-hidden="true"></i>Client results</span>
+      <div class="vhero-ticker-view"><ul class="vhero-ticker-track"><li><b>Opopop</b> +89% revenue from one main image test</li><li><b>Hapad</b> +87% month over month on Amazon</li><li><b>Ramen Bae</b> +85% year over year</li><li><b>Axil</b> +90% year over year revenue</li><li><b>Wink &middot; Carhartt</b> 87% fewer listing suppressions in 60 days</li><li><b>Amazon brand partner</b> +320% revenue in 12 months</li><li aria-hidden="true"><b>Opopop</b> +89% revenue from one main image test</li><li aria-hidden="true"><b>Hapad</b> +87% month over month on Amazon</li><li aria-hidden="true"><b>Ramen Bae</b> +85% year over year</li><li aria-hidden="true"><b>Axil</b> +90% year over year revenue</li><li aria-hidden="true"><b>Wink &middot; Carhartt</b> 87% fewer listing suppressions in 60 days</li><li aria-hidden="true"><b>Amazon brand partner</b> +320% revenue in 12 months</li></ul></div>
+    </div>
+  </section>
 
+  <section class="hero hero--reel">
     <!-- CASE STUDY CAROUSEL -->
     <section class="case-reel reveal-up" id="caseReel" aria-roledescription="carousel" aria-label="Client case studies">
       <div class="cs-track">
@@ -593,6 +594,6 @@ fbq('track', 'PageView');
   </div>
 </footer>
 
-<script src="js/main.js?v=13" defer></script>
+<script src="js/main.js?v=14" defer></script>
 </body>
 </html>
