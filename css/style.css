@@ -1200,3 +1200,35 @@ main > article > .article-hero{
   .fg-typer-line,.fg-caret,.vhero-ticker-track,.vhero-ticker-label i{animation:none;}
   .fg-t1{clip-path:none;}.fg-t2,.fg-t3{display:none;}
 }
+
+/* ===== Home: "Real brands. Real results." case study cards (Dec 2026) ===== */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+.real-results{margin:0;padding:0;max-width:none;}
+.rr-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-bottom:clamp(1.5rem,3vw,2.25rem);}
+.rr-head h2{font-family:var(--font-display);font-size:clamp(2rem,3.6vw,3rem);font-weight:600;letter-spacing:-0.03em;line-height:1.05;color:var(--ink);}
+.rr-actions{display:flex;align-items:center;gap:0.6rem;}
+.rr-all{display:inline-flex;align-items:center;height:48px;padding:0 1.4rem;border-radius:999px;border:1.5px solid var(--accent);color:var(--accent);font-weight:600;text-decoration:none;transition:background .2s ease,color .2s ease;}
+.rr-all:hover{background:var(--accent);color:#FFFFFF;}
+.rr-nav{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(11,13,18,0.18);background:#FFFFFF;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:border-color .2s ease,opacity .2s ease;}
+.rr-nav:hover{border-color:var(--ink);}
+.rr-nav[disabled]{opacity:0.35;cursor:default;}
+.rr-nav:focus-visible,.rr-all:focus-visible,.rr-card:focus-visible,.rr-track:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+.rr-track{position:relative;list-style:none;margin:0;padding:0 0 0.5rem;display:grid;grid-auto-flow:column;grid-auto-columns:min(460px,82vw);gap:clamp(1rem,2vw,1.5rem);overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain;}
+.rr-track::-webkit-scrollbar{display:none;}
+.rc-item{position:relative;scroll-snap-align:start;display:flex;flex-direction:column;gap:0.9rem;}
+.rc-card{position:relative;display:block;aspect-ratio:16/10;border-radius:18px;overflow:hidden;background:var(--ink);color:#FFFFFF;text-decoration:none;isolation:isolate;}
+.rc-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform .6s ease;filter:saturate(0.85);}
+.rc-card:hover img{transform:scale(1.07);}
+.rc-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,13,18,0.6) 0%,rgba(11,13,18,0.35) 38%,rgba(11,13,18,0.92) 100%),linear-gradient(135deg,rgba(36,71,255,0.55) 0%,rgba(11,13,18,0.35) 70%);}
+.rc-top{position:absolute;left:1.4rem;right:1.4rem;top:1.25rem;display:flex;align-items:center;justify-content:space-between;gap:0.75rem;}
+.rc-brand{font-family:var(--font-display);font-size:1.45rem;font-weight:700;letter-spacing:-0.02em;}
+.rc-chip{font-size:0.72rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;padding:0.3rem 0.6rem;border-radius:999px;background:rgba(255,255,255,0.14);border:1px solid rgba(255,255,255,0.28);white-space:nowrap;}
+.rc-stat{position:absolute;left:1.4rem;right:1.4rem;bottom:1.25rem;display:flex;flex-direction:column;gap:0.2rem;}
+.rc-num{font-family:var(--font-display);font-size:clamp(2.6rem,4.2vw,3.6rem);font-weight:700;letter-spacing:-0.04em;line-height:1;color:var(--accent-2);}
+.rc-label{font-size:1.05rem;font-weight:500;color:rgba(255,255,255,0.95);}
+.rc-desc{font-size:1.08rem;line-height:1.45;color:var(--ink);margin:0;}
+.rc-desc b{font-weight:700;}
+.rc-link{display:inline-flex;align-items:center;gap:0.35rem;font-size:0.95rem;font-weight:600;color:var(--accent);text-decoration:none;align-self:flex-start;}
+.rc-link:hover{text-decoration:underline;}
+@media (max-width:700px){.rr-nav{display:none;}.rr-head{align-items:flex-start;}}
+@media (prefers-reduced-motion:reduce){.rr-track{scroll-behavior:auto;}.rc-card img{transition:none;}}
