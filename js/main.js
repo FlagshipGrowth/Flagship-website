@@ -345,3 +345,21 @@ if('IntersectionObserver' in window){
   const fit = () => { if(h) document.documentElement.style.setProperty('--hdr-h', h.offsetHeight + 'px'); };
   fit(); window.addEventListener('resize', fit, {passive:true});
 })();
+
+// ===== Home case study cards: arrow buttons scroll the row by one card =====
+(() => {
+  const track = document.getElementById('rrTrack');
+  if(!track) return;
+  const prev = document.querySelector('.rr-prev'), next = document.querySelector('.rr-next');
+  const step = () => { const c = track.querySelector('.rc-item'); return c ? c.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0) : 400; };
+  const update = () => {
+    const max = track.scrollWidth - track.clientWidth - 2;
+    if(prev) prev.disabled = track.scrollLeft <= 2;
+    if(next) next.disabled = track.scrollLeft >= max;
+  };
+  prev && prev.addEventListener('click', () => track.scrollBy({left: -step()}));
+  next && next.addEventListener('click', () => track.scrollBy({left: step()}));
+  track.addEventListener('scroll', update, {passive:true});
+  window.addEventListener('resize', update, {passive:true});
+  update();
+})();
