@@ -1230,5 +1230,7 @@ main > article > .article-hero{
 .rc-desc b{font-weight:700;}
 .rc-link{display:inline-flex;align-items:center;gap:0.35rem;font-size:0.95rem;font-weight:600;color:var(--accent);text-decoration:none;align-self:flex-start;}
 .rc-link:hover{text-decoration:underline;}
+.rc-card--photo img{object-position:85% 30%;filter:none;}
+.rc-card--photo .rc-shade{background:linear-gradient(90deg,rgba(11,13,18,0.55) 0%,rgba(11,13,18,0.15) 50%,rgba(11,13,18,0) 70%),linear-gradient(180deg,rgba(11,13,18,0.35) 0%,rgba(11,13,18,0) 30%,rgba(11,13,18,0) 55%,rgba(11,13,18,0.75) 100%);}
 @media (max-width:700px){.rr-nav{display:none;}.rr-head{align-items:flex-start;}}
 @media (prefers-reduced-motion:reduce){.rr-track{scroll-behavior:auto;}.rc-card img{transition:none;}}
