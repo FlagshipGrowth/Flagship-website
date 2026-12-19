@@ -1218,7 +1218,7 @@ main > article > .article-hero{
 .rr-track::-webkit-scrollbar{display:none;}
 .rc-item{position:relative;scroll-snap-align:start;display:flex;flex-direction:column;gap:0.9rem;}
 .rc-card{position:relative;display:block;aspect-ratio:16/10;border-radius:18px;overflow:hidden;background:var(--ink);color:#FFFFFF;text-decoration:none;isolation:isolate;}
-.rc-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform .6s ease;}
+.rc-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform .6s ease;filter:saturate(0.85);}
 .rc-card:hover img{transform:scale(1.07);}
 .rc-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,13,18,0.6) 0%,rgba(11,13,18,0.35) 38%,rgba(11,13,18,0.92) 100%),linear-gradient(135deg,rgba(36,71,255,0.55) 0%,rgba(11,13,18,0.35) 70%);}
 .rc-top{position:absolute;left:1.4rem;right:1.4rem;top:1.25rem;display:flex;align-items:center;justify-content:space-between;gap:0.75rem;}
@@ -1235,23 +1235,3 @@ main > article > .article-hero{
 .rc-card--photo .rc-shade{background:linear-gradient(90deg,rgba(11,13,18,0.55) 0%,rgba(11,13,18,0.15) 50%,rgba(11,13,18,0) 70%),linear-gradient(180deg,rgba(11,13,18,0.35) 0%,rgba(11,13,18,0) 30%,rgba(11,13,18,0) 55%,rgba(11,13,18,0.75) 100%);}
 @media (max-width:700px){.rr-nav{display:none;}.rr-head{align-items:flex-start;}}
 @media (prefers-reduced-motion:reduce){.rr-track{scroll-behavior:auto;}.rc-card img{transition:none;}}
-
-/* Case cards without the dark overlay (Vinny, 2026-12-18): photos at full brightness; brand, chip and result sit on small solid tags. */
-.rc-shade,.rc-card--photo .rc-shade{display:none;}
-.rc-card img,.rc-card--photo img{filter:none;}
-.rc-brand{background:rgba(11,13,18,0.82);padding:0.3rem 0.7rem;border-radius:10px;font-size:1.2rem;}
-.rc-chip{background:rgba(11,13,18,0.82);border-color:rgba(255,255,255,0.18);}
-.rc-stat{right:auto;max-width:calc(100% - 2.8rem);background:rgba(11,13,18,0.82);padding:0.75rem 1rem 0.8rem;border-radius:14px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);}
-.rc-num{font-size:clamp(2.2rem,3.4vw,3rem);}
-.rc-label{font-size:0.95rem;}
-/* Case cards (Vinny, 2026-12-18: "don't block the brands"): nothing sits on the photo; brand, channel and result
-   run underneath it. */
-.rc-card{aspect-ratio:auto;overflow:visible;background:none;color:var(--ink);display:flex;flex-direction:column;gap:0.7rem;border-radius:0;isolation:auto;}
-.rc-card img,.rc-card--photo img{position:static;display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:18px;transform:none;}
-.rc-card:hover img{transform:none;filter:brightness(1.03);}
-.rc-top{position:static;display:flex;align-items:center;justify-content:space-between;gap:0.6rem;}
-.rc-brand{background:none;padding:0;border-radius:0;font-size:1.3rem;color:var(--ink);}
-.rc-chip{background:none;border:1px solid rgba(11,13,18,0.18);color:var(--muted-on-light,#5B6170);}
-.rc-stat{position:static;max-width:none;background:none;padding:0;border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none;flex-direction:row;align-items:baseline;gap:0.6rem;flex-wrap:wrap;}
-.rc-num{font-size:clamp(1.9rem,2.6vw,2.4rem);color:var(--accent);}
-.rc-label{color:var(--ink);font-size:0.98rem;}
