@@ -1286,3 +1286,14 @@ main > article > .article-hero{
 @keyframes db-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 @media (max-width:600px){.db{padding:.5rem .7rem;border-radius:14px}.db i{width:22px;height:22px}.db i::after{inset:7px}.db b{font-size:.78rem}.db em{font-size:.68rem}.db.b5{display:none}}
 @media (prefers-reduced-motion:reduce){.db{animation:none}}
+/* Footer: preview of Joey's latest LinkedIn post (2026-12-18). Update the link and quote when he posts. */
+.li-post{display:grid;gap:.6rem;margin-top:1.1rem;padding:1rem 1.1rem;border-radius:16px;text-decoration:none;color:inherit;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);transition:border-color .2s,transform .2s,background .2s;}
+.li-post:hover{border-color:#D4FF3A;background:rgba(212,255,58,.06);transform:translateY(-2px);}
+.li-head{display:flex;align-items:center;gap:.65rem;}
+.li-head img{width:36px;height:36px;border-radius:50%;object-fit:cover;}
+.li-head > span{display:grid;line-height:1.2;flex:1;min-width:0;}
+.li-head b{font-size:.9rem;color:#fff;}
+.li-head em{font-style:normal;font-size:.75rem;opacity:.7;}
+.li-head svg{color:#0A66C2;background:#fff;border-radius:4px;padding:2px;width:22px;height:22px;flex-shrink:0;}
+.li-text{font-size:.92rem;line-height:1.5;opacity:.9;}
+.li-more{font-size:.82rem;font-weight:700;color:#D4FF3A;}
